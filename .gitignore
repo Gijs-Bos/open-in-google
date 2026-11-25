@@ -1,0 +1,9 @@
+credentials.json
+client_secret_*.json
+token.json
+folder_id.txt
+log.txt
+launcher.applescript
+.venv/
+__pycache__/
+.DS_Store
