@@ -83,3 +83,5 @@ Then delete the install folder if you no longer need it. Files already uploaded 
 ## Licence
 
 [Apache License 2.0](LICENSE)
+
+Built by Gijs Bos, [Compound GTM](https://compoundgtm.io/?utm_source=github&utm_medium=referral&utm_content=open-in-google). Also by me: [Hermit CRM](https://hermitcrm.io/?utm_source=open-in-google&utm_medium=referral), a free, local CRM for one person.
