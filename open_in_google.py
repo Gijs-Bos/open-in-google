@@ -3,7 +3,7 @@
 
 Uploads each file to Google Drive (folder "Opened from Mac"), converts it to
 the native Google format and opens it in the default browser.
-Lives in ~/Code/open-in-google. Needs credentials.json from Google Cloud.
+Needs credentials.json from Google Cloud, next to this file.
 """
 import datetime
 import os
@@ -119,7 +119,7 @@ def main(paths):
         return 0
     if not os.path.exists(CREDENTIALS):
         alert("Setup not finished: credentials.json is missing in " + HERE +
-              ". Follow step 2 of the setup instructions.")
+              ". See 'Google Cloud setup' in the README.")
         return 1
     try:
         from googleapiclient.discovery import build

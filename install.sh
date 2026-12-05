@@ -9,14 +9,16 @@ set -euo pipefail
 REPO_RAW="https://raw.githubusercontent.com/gijs-bos/open-in-google/main"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd || echo "")"
 
-# Install folder: the clone itself, or ~/.open-in-google when piped from curl.
+# Install folder: the clone itself, or ~/open-in-google when piped from curl,
+# so the README's paths are right for both.
 if [ -n "$SCRIPT_DIR" ] && [ -f "$SCRIPT_DIR/open_in_google.py" ]; then
   APP_DIR="$SCRIPT_DIR"
 else
-  APP_DIR="${OPEN_IN_GOOGLE_DIR:-$HOME/.open-in-google}"
+  APP_DIR="${OPEN_IN_GOOGLE_DIR:-$HOME/open-in-google}"
   mkdir -p "$APP_DIR"
-  echo "==> Downloading open_in_google.py"
+  echo "==> Downloading open_in_google.py and uninstall.sh"
   curl -fsSL "$REPO_RAW/open_in_google.py" -o "$APP_DIR/open_in_google.py"
+  curl -fsSL "$REPO_RAW/uninstall.sh" -o "$APP_DIR/uninstall.sh"
 fi
 chmod +x "$APP_DIR/open_in_google.py"
 

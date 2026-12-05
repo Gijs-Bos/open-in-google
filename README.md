@@ -2,6 +2,8 @@
 
 Double-click a `.csv` or `.docx` file on your Mac and it opens in **Google Sheets** or **Google Docs**.
 
+![Illustration: double-clicking customers.csv in Finder opens it as a Google Sheet in the browser](docs/demo.png)
+
 macOS can only set an installed app as the default for a file type, and Google Sheets and Docs live in the browser. This small helper app fills that gap: it uploads the file to your Google Drive, converts it to a Google Sheet or Doc, and opens it in your browser.
 
 - `.csv`, `.xlsx`, `.xls` open in Google Sheets
@@ -30,7 +32,7 @@ Or without git:
 curl -fsSL https://raw.githubusercontent.com/gijs-bos/open-in-google/main/install.sh | bash
 ```
 
-This installs into `$HOME/.open-in-google`. Wherever it lives, the installer:
+Both ways install into `$HOME/open-in-google`. The installer:
 
 1. Creates a Python virtual environment with the Google client libraries
 2. Builds `$HOME/Applications/Open in Google.app`
